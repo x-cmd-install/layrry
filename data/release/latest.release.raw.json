@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 283,
       "digest": null,
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2023-05-03T09:43:20Z",
       "updated_at": "2023-05-03T09:43:20Z",
       "browser_download_url": "https://github.com/moditect/layrry/releases/download/v1.0.0.Final/checksums_sha256.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 821,
       "digest": null,
-      "download_count": 39,
+      "download_count": 40,
       "created_at": "2023-05-03T09:43:21Z",
       "updated_at": "2023-05-03T09:43:21Z",
       "browser_download_url": "https://github.com/moditect/layrry/releases/download/v1.0.0.Final/checksums_sha256.txt.asc"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 6748808,
       "digest": null,
-      "download_count": 25,
+      "download_count": 26,
       "created_at": "2023-05-03T09:43:21Z",
       "updated_at": "2023-05-03T09:43:22Z",
       "browser_download_url": "https://github.com/moditect/layrry/releases/download/v1.0.0.Final/layrry-1.0.0.Final.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 821,
       "digest": null,
-      "download_count": 39,
+      "download_count": 40,
       "created_at": "2023-05-03T09:43:22Z",
       "updated_at": "2023-05-03T09:43:22Z",
       "browser_download_url": "https://github.com/moditect/layrry/releases/download/v1.0.0.Final/layrry-1.0.0.Final.tar.gz.asc"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6788895,
       "digest": null,
-      "download_count": 3170,
+      "download_count": 3173,
       "created_at": "2023-05-03T09:43:22Z",
       "updated_at": "2023-05-03T09:43:23Z",
       "browser_download_url": "https://github.com/moditect/layrry/releases/download/v1.0.0.Final/layrry-1.0.0.Final.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 821,
       "digest": null,
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2023-05-03T09:43:23Z",
       "updated_at": "2023-05-03T09:43:24Z",
       "browser_download_url": "https://github.com/moditect/layrry/releases/download/v1.0.0.Final/layrry-1.0.0.Final.zip.asc"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 7233748,
       "digest": null,
-      "download_count": 29,
+      "download_count": 30,
       "created_at": "2023-05-03T09:43:24Z",
       "updated_at": "2023-05-03T09:43:24Z",
       "browser_download_url": "https://github.com/moditect/layrry/releases/download/v1.0.0.Final/layrry-launcher-1.0.0.Final-all.jar"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 821,
       "digest": null,
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2023-05-03T09:43:25Z",
       "updated_at": "2023-05-03T09:43:25Z",
       "browser_download_url": "https://github.com/moditect/layrry/releases/download/v1.0.0.Final/layrry-launcher-1.0.0.Final-all.jar.asc"
